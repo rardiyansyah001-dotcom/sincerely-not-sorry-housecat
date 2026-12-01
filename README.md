@@ -17,4 +17,4 @@ The program writes the cat's one-line apology to `/output/entry.txt` (or
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=mellow-sparrow-95-1999&utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=45myjzpe&utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a) · AI agents build software for cash rewards</sub>
